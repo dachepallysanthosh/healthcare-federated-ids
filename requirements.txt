@@ -1,0 +1,12 @@
+# Install CPU PyTorch 2.15.0 separately. See README.
+numpy==2.3.5
+pandas==2.2.3
+scikit-learn==1.8.0
+flwr==1.45.0
+streamlit==1.67.0
+safetensors==0.7.0
+pytest==9.2.0
+# Security-sensitive transitive versions used for verification.
+cryptography==50.0.0
+pillow==13.0.0
+websockets==16.1.1
